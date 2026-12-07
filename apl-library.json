@@ -1,0 +1,20 @@
+{
+  "name": "i2",
+  "package": "i2",
+  "version": "1.0.0",
+  "title": "مكتبة i2 — مكتبة i2 للغة APL للغة APL",
+  "description": "مكتبة i2 للغة APL. كلمات عربية للغة APL تلف حزمة i2.",
+  "entry": "i2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "i2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "i2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-i2"
+}
